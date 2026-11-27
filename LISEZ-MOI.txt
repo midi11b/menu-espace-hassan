@@ -1,0 +1,7 @@
+APK Espace Hassan - construction automatique avec GitHub
+
+1. Creez un compte gratuit sur github.com, puis un nouveau depot (New repository).
+2. Envoyez tout le contenu de ce dossier dans le depot (dossier .github inclus).
+3. Ouvrez l'onglet Actions, lancez "Build APK" et attendez environ 5 minutes.
+4. Ouvrez l'execution terminee, telechargez "espace-hassan-apk" : c'est l'APK (dans un zip).
+5. Envoyez l'APK sur le telephone Android et installez-le (autoriser les sources inconnues).
